@@ -1,6 +1,4 @@
 # Caderno Temático - IAM com NotebookLM
-
-## Objetivo
 Este projeto tem como objetivo estudar os conceitos de IAM utilizando IA como ferramenta de apoio no aprendizado.
 
 ---
